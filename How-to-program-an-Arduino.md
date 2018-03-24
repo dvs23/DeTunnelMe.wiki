@@ -1,5 +1,3 @@
-# How to program an Arduino
-
 Basically, a good starting point is [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
 
 If you really just want to burn a sketch to your Arduino, you need to do the following:
