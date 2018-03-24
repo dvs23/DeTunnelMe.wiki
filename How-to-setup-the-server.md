@@ -1,5 +1,3 @@
-# How to setup the server
-
 ## Raspberry Pi
 
 For setting up a headless Raspberry Pi 3 using Wifi, I reccommend this tutorial: [https://caffinc.github.io/2016/12/raspberry-pi-3-headless/](https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)
