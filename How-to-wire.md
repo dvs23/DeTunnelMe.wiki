@@ -22,8 +22,8 @@ As many clients as you need, consisting of:
 
 Server
 
-![](./server_Steckplatine.jpg)
+![](https://github.com/username/repository/blob/master/docs/server_Steckplatine.jpg)
 
 Client
 
-![](./client_Steckplatine.jpg)
+![](https://github.com/username/repository/blob/master/docs/client_Steckplatine.jpg)
