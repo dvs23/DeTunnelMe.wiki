@@ -1,5 +1,3 @@
-# How to wire
-
 There are two parts you need to build to get a running DeTunnelMe system.
 
 A server serving the webpage and sending commands to the clients via 433MHz modules, consisting of:
